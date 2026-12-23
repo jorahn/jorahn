@@ -16,7 +16,7 @@ Qwen3.8-Flash-Next (about 180B parameters, 6B active, 4-bit) on two 2016 Dell R5
 
 ## Post-training for CAD code (2026)
 
-Qwen4-35B-A3B learns to write CadQuery programs, scored on whether the geometry matches exactly. On held-out items: 14.2% for the base model, 66.7% after a short supervised run and RL, 54.6% after distillation.
+Qwen4-35B-A3B learns to write CadQuery programs, scored on whether the geometry matches the reference within a small tolerance. On held-out items: 14.2% for the base model, 66.7% after a short supervised run and RL, 54.6% after distillation.
 
 ## ROOK and RookWorld (2024–25)
 
